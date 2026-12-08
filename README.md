@@ -122,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/shruthikasuyaraj/Leetcode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/shruthikasuyaraj/Leetcode/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/shruthikasuyaraj/Leetcode/tree/master/0547-number-of-provinces) |
+| [0684-redundant-connection](https://github.com/shruthikasuyaraj/Leetcode/tree/master/0684-redundant-connection) |
 | [1970-last-day-where-you-can-still-cross](https://github.com/shruthikasuyaraj/Leetcode/tree/master/1970-last-day-where-you-can-still-cross) |
 ## Breadth-First Search
 |  |
@@ -129,11 +130,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/shruthikasuyaraj/Leetcode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/shruthikasuyaraj/Leetcode/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/shruthikasuyaraj/Leetcode/tree/master/0547-number-of-provinces) |
+| [0684-redundant-connection](https://github.com/shruthikasuyaraj/Leetcode/tree/master/0684-redundant-connection) |
 | [1970-last-day-where-you-can-still-cross](https://github.com/shruthikasuyaraj/Leetcode/tree/master/1970-last-day-where-you-can-still-cross) |
 ## Union-Find
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/shruthikasuyaraj/Leetcode/tree/master/0547-number-of-provinces) |
+| [0684-redundant-connection](https://github.com/shruthikasuyaraj/Leetcode/tree/master/0684-redundant-connection) |
 | [1970-last-day-where-you-can-still-cross](https://github.com/shruthikasuyaraj/Leetcode/tree/master/1970-last-day-where-you-can-still-cross) |
 ## Matrix
 |  |
@@ -147,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/shruthikasuyaraj/Leetcode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/shruthikasuyaraj/Leetcode/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/shruthikasuyaraj/Leetcode/tree/master/0547-number-of-provinces) |
+| [0684-redundant-connection](https://github.com/shruthikasuyaraj/Leetcode/tree/master/0684-redundant-connection) |
 ## Design
 |  |
 | ------- |
