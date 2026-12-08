@@ -119,11 +119,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/shruthikasuyaraj/Leetcode/tree/master/0207-course-schedule) |
 | [0547-number-of-provinces](https://github.com/shruthikasuyaraj/Leetcode/tree/master/0547-number-of-provinces) |
 | [1970-last-day-where-you-can-still-cross](https://github.com/shruthikasuyaraj/Leetcode/tree/master/1970-last-day-where-you-can-still-cross) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/shruthikasuyaraj/Leetcode/tree/master/0207-course-schedule) |
 | [0547-number-of-provinces](https://github.com/shruthikasuyaraj/Leetcode/tree/master/0547-number-of-provinces) |
 | [1970-last-day-where-you-can-still-cross](https://github.com/shruthikasuyaraj/Leetcode/tree/master/1970-last-day-where-you-can-still-cross) |
 ## Union-Find
@@ -140,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/shruthikasuyaraj/Leetcode/tree/master/0207-course-schedule) |
 | [0547-number-of-provinces](https://github.com/shruthikasuyaraj/Leetcode/tree/master/0547-number-of-provinces) |
 ## Design
 |  |
@@ -208,4 +211,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1280-students-and-examinations](https://github.com/shruthikasuyaraj/Leetcode/tree/master/1280-students-and-examinations) |
 | [1327-list-the-products-ordered-in-a-period](https://github.com/shruthikasuyaraj/Leetcode/tree/master/1327-list-the-products-ordered-in-a-period) |
 | [1517-find-users-with-valid-e-mails](https://github.com/shruthikasuyaraj/Leetcode/tree/master/1517-find-users-with-valid-e-mails) |
+## Topological Sort
+|  |
+| ------- |
+| [0207-course-schedule](https://github.com/shruthikasuyaraj/Leetcode/tree/master/0207-course-schedule) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [0207-course-schedule](https://github.com/shruthikasuyaraj/Leetcode/tree/master/0207-course-schedule) |
 <!---LeetCode Topics End-->
